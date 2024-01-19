@@ -1,4 +1,4 @@
-# Building ML-Machine
+# Selecting variant
 
 The first step of the build process is selecting which build variant should be built.
 
