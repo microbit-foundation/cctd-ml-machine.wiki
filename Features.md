@@ -20,7 +20,7 @@ We can use features specified in features.json by using the utility file Feature
 
 # Feature flags
 
-Feature flags are strings that can be placed in the browser's cookies to change how the system behaves. To enable features that are behind feature flags, create a cookie on the domain, named `fflags`. Then create a comma-separated list of the features you wish to enable.
+Feature flags are strings that can be placed in the browser's cookies to change how the system behaves. To enable features that are behind feature flags, create a cookie on the domain you wish to test on, named `fflags`. Then create a comma-separated list of the features you wish to enable.
 
 Feature flags are used for in-development feature testing in production. This means it is subject to frequent change and undefined behaviours.
 
