@@ -26,9 +26,8 @@ Feature flags are used for in-development feature testing in production. This me
 
 ### List of feature flags
 - `FEATURE-TOGGLE-ALWAYS-TRUE` - Forcefully set features in features.json to true at runtime. Features toggles in the features.json, such as KNN_MODEL will now always be set to true, despite it's configuration value.
-- `loss-graph` - Enables the loss-over-time graph for the neural network model.
 
-example value of fflags `FEATURE-TOGGLE-ALWAYS-TRUE,loss-graph`
+example value of fflags `FEATURE-TOGGLE-ALWAYS-TRUE`
 
 ### Setting fflags
 
